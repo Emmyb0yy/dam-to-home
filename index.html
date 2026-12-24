@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How electricity gets to your lamp, from a dam to a transformer to home</title>
+<meta name="claude:search" content="An interactive 3D engineering drawing on light drafting paper that follows electricity from a dam to a lamp. Water spins a turbine, magnets pass copper in a generator, a transformer raises the voltage, towers carry it, and the transformer on the street pole opens up to show its coils, steel core and changing magnetic field. Readers can take the transformer apart and feed it steady current to see the lamp go out.">
+<meta name="description" content="Follow electricity from a dam to a lamp in one interactive 3D drawing. Open the transformer, take it apart, feed it steady current. Built in code, with no 3D models, images or audio files.">
+<link rel="stylesheet" href="css/sheet.css">
+</head>
+<body>
+<main>
+  <h1 class="sr">How electricity gets from a dam to your lamp</h1>
+  <p class="sr">An interactive drawing. Falling water spins a turbine. The turbine spins magnets past copper coils, which makes a voltage. A transformer raises that voltage for the long lines, and substations lower it again. On the street pole, a transformer turns 7,200 volts into 240: current in the first coil makes a changing magnetic field in a steel core, and that changing field makes a voltage in the second coil. The coils never touch. Use the buttons along the bottom, the space bar to pause, and the arrow keys to move between chapters.</p>
+  <canvas id="paper" aria-hidden="true"></canvas>
+  <canvas id="gl" aria-label="3D drawing of a dam, power lines, a transformer and a house"></canvas>
+  <canvas id="ui" tabindex="0" aria-label="Drawing and controls"></canvas>
+  <div id="note" class="note">Drawing the dam…</div>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

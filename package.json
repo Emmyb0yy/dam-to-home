@@ -1,0 +1,14 @@
+{
+  "name": "dam-to-home",
+  "private": true,
+  "type": "module",
+  "description": "Electricity from a dam to a lamp, with the transformer opened up, built from code. Tools in this file are only for the check and the video capture; the page itself needs no install.",
+  "scripts": {
+    "check": "node test/sim-check.mjs",
+    "video": "xvfb-run -a -s '-screen 0 1280x1024x24' node tools/render-video.mjs landscape"
+  },
+  "devDependencies": {
+    "gl": "^8.1.6",
+    "@napi-rs/canvas": "^0.1.65"
+  }
+}
